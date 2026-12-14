@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reportes | AgriMarket</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="admin.html" aria-label="AgriMarket, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2E6B3F"/><path d="M11 29c0-10 7-17 18-17 0 11-7 18-17 18" fill="#9FD3A4"/><path d="M11 29l10-10" stroke="#1B4229" stroke-width="2.4" stroke-linecap="round"/></svg><span>Agri<em>Market</em></span></a>
+      <nav class="nav-principal" aria-label="Navegación principal">
+          <a href="admin.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 19c1-3.5 3.6-5 6.5-5s5.5 1.5 6.5 5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14c2 .6 3.2 2.3 3.6 5"/></svg> Validación <span class="contador">3</span></a>
+          <a href="admin-reportes.html" class="activo" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><rect x="5" y="11" width="3" height="6"/><rect x="10.5" y="5" width="3" height="12"/><rect x="16" y="8" width="3" height="9"/></svg> Reportes</a>
+      </nav>
+      <div class="acciones-encabezado">
+        <span class="usuario-chip"><span class="avatar maiz">AD</span>Administrador</span>
+        <a class="btn btn-texto solo-escritorio" href="index.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg> Salir</a>
+        <button class="btn-menu" type="button" data-menu="menu-movil" aria-expanded="false" aria-label="Abrir menú"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="menu-movil" id="menu-movil" aria-label="Menú">
+      <a href="admin.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 19c1-3.5 3.6-5 6.5-5s5.5 1.5 6.5 5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14c2 .6 3.2 2.3 3.6 5"/></svg> Validación</a>
+      <a href="admin-reportes.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><rect x="5" y="11" width="3" height="6"/><rect x="10.5" y="5" width="3" height="12"/><rect x="16" y="8" width="3" height="9"/></svg> Reportes</a>
+      <a href="index.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg> Cerrar sesión</a>
+    </nav>
+  </header>
+
+  <main class="pagina">
+    <div class="contenedor">
+      <div class="titulo-pagina titulo-con-accion animar">
+        <div><h1 class="mb-0">Reportes</h1><p>Datos para saber si AgriMarket está conectando a productores y compradores.</p></div>
+        <div><label class="sr-only" for="periodo">Periodo</label><select id="periodo" style="min-width:220px"><option>Últimos 30 días</option><option>Últimos 7 días</option><option>Desde el inicio</option></select></div>
+      </div>
+      <div class="resumen mb-5">
+        <div class="dato"><div class="numero" data-contar="14">14</div><div class="etiqueta-dato">Productores aprobados</div></div>
+        <div class="dato"><div class="numero" data-contar="38">38</div><div class="etiqueta-dato">Productos publicados</div></div>
+        <div class="dato"><div class="numero" data-contar="64">64</div><div class="etiqueta-dato">Solicitudes enviadas</div></div>
+        <div class="dato destacado"><div class="numero" data-contar="41">41</div><div class="etiqueta-dato">Solicitudes aceptadas (64 %)</div></div>
+      </div>
+      <div class="panel-grid mitades">
+        <section class="tarjeta">
+          <h2>Solicitudes por estado</h2>
+          <div class="barras">
+            <div class="barra-fila"><span>Aceptadas</span><div class="barra"><span class="" style="--valor:100%"></span></div><strong>41</strong></div>
+            <div class="barra-fila"><span>Pendientes</span><div class="barra"><span class="maiz" style="--valor:22%"></span></div><strong>9</strong></div>
+            <div class="barra-fila"><span>Rechazadas</span><div class="barra"><span class="tierra" style="--valor:20%"></span></div><strong>8</strong></div>
+            <div class="barra-fila"><span>Canceladas</span><div class="barra"><span class="gris" style="--valor:15%"></span></div><strong>6</strong></div>
+          </div>
+        </section>
+        <section class="tarjeta">
+          <h2>Productos por categoría</h2>
+          <div class="barras">
+            <div class="barra-fila"><span>Verduras</span><div class="barra"><span class="" style="--valor:100%"></span></div><strong>11</strong></div>
+            <div class="barra-fila"><span>Frutas</span><div class="barra"><span class="" style="--valor:82%"></span></div><strong>9</strong></div>
+            <div class="barra-fila"><span>Tubérculos</span><div class="barra"><span class="" style="--valor:55%"></span></div><strong>6</strong></div>
+            <div class="barra-fila"><span>Huevos</span><div class="barra"><span class="" style="--valor:36%"></span></div><strong>4</strong></div>
+            <div class="barra-fila"><span>Hierbas</span><div class="barra"><span class="" style="--valor:36%"></span></div><strong>4</strong></div>
+            <div class="barra-fila"><span>Lácteos</span><div class="barra"><span class="" style="--valor:18%"></span></div><strong>2</strong></div>
+            <div class="barra-fila"><span>Granos</span><div class="barra"><span class="" style="--valor:18%"></span></div><strong>2</strong></div>
+          </div>
+        </section>
+        <section class="tarjeta">
+          <h2>Productores por municipio</h2>
+          <div class="barras">
+            <div class="barra-fila"><span>Facatativá</span><div class="barra"><span class="tierra" style="--valor:100%"></span></div><strong>3</strong></div>
+            <div class="barra-fila"><span>Subachoque</span><div class="barra"><span class="tierra" style="--valor:100%"></span></div><strong>3</strong></div>
+            <div class="barra-fila"><span>Tabio</span><div class="barra"><span class="tierra" style="--valor:67%"></span></div><strong>2</strong></div>
+            <div class="barra-fila"><span>Tenjo</span><div class="barra"><span class="tierra" style="--valor:67%"></span></div><strong>2</strong></div>
+            <div class="barra-fila"><span>Cajicá</span><div class="barra"><span class="tierra" style="--valor:67%"></span></div><strong>2</strong></div>
+            <div class="barra-fila"><span>Zipaquirá</span><div class="barra"><span class="tierra" style="--valor:33%"></span></div><strong>1</strong></div>
+            <div class="barra-fila"><span>Sopó</span><div class="barra"><span class="tierra" style="--valor:33%"></span></div><strong>1</strong></div>
+          </div>
+        </section>
+        <section class="tarjeta">
+          <h2>Publicaciones para revisar</h2>
+          <p class="texto-suave">Publicaciones con datos que no coinciden o que parecen de un intermediario.</p>
+          <div class="lista">
+            <article class="item">
+              <div><p class="item-titulo">Aguacate Hass · $4.000 / unidad</p><div class="item-datos"><span>Publicado por Héctor R. · Mosquera</span></div><p class="texto-suave mb-0">El aguacate Hass no se cultiva en la Sabana. Revisar origen.</p></div>
+              <div class="item-acciones"><button class="btn btn-peligro btn-sm" type="button" data-desactivar-pub><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-3 3.4M6.6 6.6C4.3 8.2 3 12 3 12s4 6 9 6c1.6 0 3-.4 4.3-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg> Desactivar</button></div>
+            </article>
+            <article class="item">
+              <div><p class="item-titulo">Papa criolla · $1.000 / bulto</p><div class="item-datos"><span>Publicado por Pedro L. · Funza</span></div><p class="texto-suave mb-0">Precio muy por debajo de lo normal. Puede ser un error de unidad.</p></div>
+              <div class="item-acciones"><button class="btn btn-peligro btn-sm" type="button" data-desactivar-pub><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-3 3.4M6.6 6.6C4.3 8.2 3 12 3 12s4 6 9 6c1.6 0 3-.4 4.3-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg> Desactivar</button></div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <div class="avisos" id="avisos" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

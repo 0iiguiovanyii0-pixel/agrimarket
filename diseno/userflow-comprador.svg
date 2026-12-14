@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1640" width="1100" height="1640" font-family="Nunito Sans, Arial">
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#545D54"/></marker></defs>
+<rect width="1100" height="1640" fill="#FFFFFF"/>
+<text x="30" y="44" font-family="Nunito, Arial" font-weight="800" font-size="24" fill="#1B4229">User Flow del comprador · prototipo v2</text>
+<path d="M470 112 L470 145" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M470 205 L470 245" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M470 305 L470 342" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M595 390 L680 390" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<rect x="623" y="377" width="44" height="22" rx="11" fill="#FFFFFF" stroke="#DCD5C6"/><text x="645" y="393" font-size="14" font-weight="700" text-anchor="middle" fill="#1E261F">No</text>
+<path d="M810 360 L810 275 L620 275" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M470 438 L470 480" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<rect x="476" y="445" width="44" height="22" rx="11" fill="#FFFFFF" stroke="#DCD5C6"/><text x="498" y="461" font-size="14" font-weight="700" text-anchor="middle" fill="#1E261F">Sí</text>
+<path d="M470 540 L470 577" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M595 625 L680 625" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<rect x="623" y="612" width="44" height="22" rx="11" fill="#FFFFFF" stroke="#DCD5C6"/><text x="645" y="628" font-size="14" font-weight="700" text-anchor="middle" fill="#1E261F">No</text>
+<path d="M810 595 L810 510 L620 510" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M470 673 L470 712" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<rect x="476" y="679" width="44" height="22" rx="11" fill="#FFFFFF" stroke="#DCD5C6"/><text x="498" y="695" font-size="14" font-weight="700" text-anchor="middle" fill="#1E261F">Sí</text>
+<path d="M470 768 L470 807" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M595 855 L680 855" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<rect x="623" y="842" width="44" height="22" rx="11" fill="#FFFFFF" stroke="#DCD5C6"/><text x="645" y="858" font-size="14" font-weight="700" text-anchor="middle" fill="#1E261F">No</text>
+<path d="M810 885 L810 975 L620 975" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M470 903 L470 945" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<rect x="476" y="911" width="44" height="22" rx="11" fill="#FFFFFF" stroke="#DCD5C6"/><text x="498" y="927" font-size="14" font-weight="700" text-anchor="middle" fill="#1E261F">Sí</text>
+<path d="M470 1005 L470 1050" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M470 1110 L470 1155" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M470 1215 L470 1255" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M340 1305 L250 1305" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M600 1305 L680 1305" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M940 1305 L1050 1305 L1050 250 L620 250" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M470 1355 L470 1400" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<path d="M470 1460 L470 1508" fill="none" stroke="#545D54" stroke-width="2" marker-end="url(#f)"/>
+<rect x="370.0" y="68.0" width="200" height="44" rx="22.0" fill="#1B4229" stroke="#1B4229" stroke-width="2"/>
+<text x="470" y="95" font-size="15" font-weight="800" text-anchor="middle" fill="#FFFFFF">Entra a AgriMarket</text>
+<rect x="320.0" y="145.0" width="300" height="60" rx="10" fill="#E4EFE3" stroke="#2E6B3F" stroke-width="2"/>
+<text x="470" y="171" font-size="15" font-weight="800" text-anchor="middle" fill="#1E261F">Inicio</text>
+<text x="470" y="189" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">busca o elige una categoría</text>
+<rect x="320.0" y="245.0" width="300" height="60" rx="10" fill="#E4EFE3" stroke="#2E6B3F" stroke-width="2"/>
+<text x="470" y="271" font-size="15" font-weight="800" text-anchor="middle" fill="#1E261F">Catálogo</text>
+<text x="470" y="289" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">filtros, orden y resultados</text>
+<polygon points="470,342.0 595.0,390 470,438.0 345.0,390" fill="#FFF3D1" stroke="#B08A1E" stroke-width="2"/>
+<text x="470" y="386" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">¿Encuentra lo</text>
+<text x="470" y="404" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">que busca?</text>
+<rect x="680.0" y="360.0" width="260" height="60" rx="10" fill="#FFFFFF" stroke="#8C8574" stroke-width="2"/>
+<text x="810" y="386" font-size="15" font-weight="800" text-anchor="middle" fill="#1E261F">Quita filtros o</text>
+<text x="810" y="404" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">cambia de categoría</text>
+<rect x="320.0" y="480.0" width="300" height="60" rx="10" fill="#E4EFE3" stroke="#2E6B3F" stroke-width="2"/>
+<text x="470" y="506" font-size="15" font-weight="800" text-anchor="middle" fill="#1E261F">Detalle del producto</text>
+<text x="470" y="524" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">precio, origen y entregas</text>
+<polygon points="470,577.0 595.0,625 470,673.0 345.0,625" fill="#FFF3D1" stroke="#B08A1E" stroke-width="2"/>
+<text x="470" y="621" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">¿Confía en</text>
+<text x="470" y="639" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">el productor?</text>
+<rect x="680.0" y="595.0" width="260" height="60" rx="10" fill="#E4EFE3" stroke="#2E6B3F" stroke-width="2"/>
+<text x="810" y="621" font-size="15" font-weight="800" text-anchor="middle" fill="#1E261F">Perfil del productor</text>
+<text x="810" y="639" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">finca y “verificado”</text>
+<rect x="320.0" y="712.0" width="300" height="56" rx="10" fill="#FFFFFF" stroke="#8C8574" stroke-width="2"/>
+<text x="470" y="736" font-size="15" font-weight="800" text-anchor="middle" fill="#1E261F">Elige la cantidad y toca</text>
+<text x="470" y="754" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">“Enviar solicitud”</text>
+<polygon points="470,807.0 595.0,855 470,903.0 345.0,855" fill="#FFF3D1" stroke="#B08A1E" stroke-width="2"/>
+<text x="470" y="851" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">¿Tiene sesión</text>
+<text x="470" y="869" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">iniciada?</text>
+<rect x="680.0" y="825.0" width="260" height="60" rx="10" fill="#E4EFE3" stroke="#2E6B3F" stroke-width="2"/>
+<text x="810" y="851" font-size="15" font-weight="800" text-anchor="middle" fill="#1E261F">Ingreso o registro</text>
+<text x="810" y="869" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">vuelve al producto</text>
+<rect x="320.0" y="945.0" width="300" height="60" rx="10" fill="#E4EFE3" stroke="#2E6B3F" stroke-width="2"/>
+<text x="470" y="971" font-size="15" font-weight="800" text-anchor="middle" fill="#1E261F">Solicitud</text>
+<text x="470" y="989" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">cantidad, entrega y mensaje</text>
+<rect x="320.0" y="1050.0" width="300" height="60" rx="10" fill="#E4EFE3" stroke="#2E6B3F" stroke-width="2"/>
+<text x="470" y="1076" font-size="15" font-weight="800" text-anchor="middle" fill="#1E261F">Confirmación</text>
+<text x="470" y="1094" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">“Tu solicitud fue enviada”</text>
+<rect x="320.0" y="1155.0" width="300" height="60" rx="10" fill="#E4EFE3" stroke="#2E6B3F" stroke-width="2"/>
+<text x="470" y="1181" font-size="15" font-weight="800" text-anchor="middle" fill="#1E261F">Mis solicitudes</text>
+<text x="470" y="1199" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">estado de cada pedido</text>
+<polygon points="470,1255.0 600.0,1305 470,1355.0 340.0,1305" fill="#FFF3D1" stroke="#B08A1E" stroke-width="2"/>
+<text x="470" y="1301" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">¿Qué respondió</text>
+<text x="470" y="1319" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">el productor?</text>
+<rect x="40.0" y="1269.0" width="210" height="72" rx="10" fill="#FFFFFF" stroke="#8C8574" stroke-width="2"/>
+<text x="145" y="1301" font-size="15" font-weight="800" text-anchor="middle" fill="#1E261F">Espera o cancela</text>
+<text x="145" y="1319" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">(pide confirmación)</text>
+<rect x="680.0" y="1275.0" width="260" height="60" rx="10" fill="#FFFFFF" stroke="#8C8574" stroke-width="2"/>
+<text x="810" y="1301" font-size="15" font-weight="800" text-anchor="middle" fill="#1E261F">Lee el motivo y</text>
+<text x="810" y="1319" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">busca otro producto</text>
+<rect x="320.0" y="1400.0" width="300" height="60" rx="10" fill="#E2EEF6" stroke="#1D5C86" stroke-width="2"/>
+<text x="470" y="1426" font-size="15" font-weight="800" text-anchor="middle" fill="#1E261F">WhatsApp con mensaje listo</text>
+<text x="470" y="1444" font-size="15" font-weight="600" text-anchor="middle" fill="#1E261F">acuerdan pago y entrega</text>
+<rect x="370.0" y="1508.0" width="200" height="44" rx="22.0" fill="#1B4229" stroke="#1B4229" stroke-width="2"/>
+<text x="470" y="1535" font-size="15" font-weight="800" text-anchor="middle" fill="#FFFFFF">Recibe el producto</text>
+<g font-size="14" font-weight="700" fill="#1E261F"><rect x="254.0" y="1276" width="82" height="22" rx="11" fill="#fff" stroke="#DCD5C6"/><text x="295.0" y="1292" text-anchor="middle">Pendiente</text><rect x="597.0" y="1276" width="86" height="22" rx="11" fill="#fff" stroke="#DCD5C6"/><text x="640.0" y="1292" text-anchor="middle">Rechazada</text><rect x="480" y="1366" width="84" height="22" rx="11" fill="#fff" stroke="#DCD5C6"/><text x="522" y="1382" text-anchor="middle">Aceptada</text></g><g font-family="Nunito Sans, Arial" font-size="14"><rect x="30" y="1595" width="26" height="18" rx="5" fill="#E4EFE3" stroke="#2E6B3F" stroke-width="2"/><text x="64" y="1609">Pantalla del prototipo</text><polygon points="250,1604 263,1593 276,1604 263,1615" fill="#FFF3D1" stroke="#B08A1E" stroke-width="2"/><text x="284" y="1609">Decisión</text><rect x="370" y="1595" width="26" height="18" rx="5" fill="#FFFFFF" stroke="#8C8574" stroke-width="2"/><text x="404" y="1609">Acción del usuario</text><rect x="560" y="1595" width="26" height="18" rx="5" fill="#E2EEF6" stroke="#1D5C86" stroke-width="2"/><text x="594" y="1609">Fuera de la plataforma</text></g></svg>

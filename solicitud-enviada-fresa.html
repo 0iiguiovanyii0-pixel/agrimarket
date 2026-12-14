@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solicitud enviada | AgriMarket</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="con-nav-inferior">
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="catalogo-sesion.html" aria-label="AgriMarket, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2E6B3F"/><path d="M11 29c0-10 7-17 18-17 0 11-7 18-17 18" fill="#9FD3A4"/><path d="M11 29l10-10" stroke="#1B4229" stroke-width="2.4" stroke-linecap="round"/></svg><span>Agri<em>Market</em></span></a>
+      <nav class="nav-principal" aria-label="Navegación principal">
+          <a href="catalogo-sesion.html" class="activo" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10h14l-1.5 9h-11z"/><path d="M8 10l4-6 4 6"/><path d="M10 14v2M14 14v2"/></svg> Productos</a>
+          <a href="mis-solicitudes.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13"/><path d="M4 13v6h16v-6h-5l-1 2h-4l-1-2z"/></svg> Mis solicitudes <span class="contador">1</span></a>
+      </nav>
+      <div class="acciones-encabezado">
+        <span class="usuario-chip"><span class="avatar tierra">LG</span>Laura</span>
+        <a class="btn btn-texto solo-escritorio" href="index.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg> Salir</a>
+        
+      </div>
+    </div>
+  </header>
+
+  <main class="pagina">
+    <div class="contenedor">
+      <div class="confirmacion">
+        <div class="icono-exito"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+        <h1 class="animar" style="--retraso:.2s">Tu solicitud fue enviada</h1>
+        <p class="texto-suave animar" style="--retraso:.28s">Le enviamos tu solicitud de <strong>fresa</strong> a Rosa Elena Cárdenas.</p>
+        <p class="animar" style="--retraso:.34s"><span class="estado pendiente">Pendiente</span></p>
+        <div class="tarjeta que-sigue animar" style="--retraso:.4s">
+          <h2>¿Qué sigue?</h2>
+          <ol>
+            <li>Rosa Elena revisa tu solicitud y la acepta o la rechaza.</li>
+            <li>Te avisamos por correo cuando responda.</li>
+            <li>Si la acepta, verás su número y un botón de WhatsApp para acordar el pago y la entrega.</li>
+          </ol>
+        </div>
+        <div class="flex wrap gap-3 animar" style="justify-content:center;--retraso:.48s">
+          <a class="btn btn-primario" href="mis-solicitudes.html">Ver mis solicitudes</a>
+          <a class="btn btn-secundario" href="catalogo-sesion.html">Seguir viendo productos</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <nav class="nav-inferior" aria-label="Navegación rápida">
+    <a href="catalogo-sesion.html" class="activo" aria-current="page"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10h14l-1.5 9h-11z"/><path d="M8 10l4-6 4 6"/><path d="M10 14v2M14 14v2"/></svg>Productos</a>
+    <a href="mis-solicitudes.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13"/><path d="M4 13v6h16v-6h-5l-1 2h-4l-1-2z"/></svg>Solicitudes<span class="contador">1</span></a>
+    <a href="index.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>Salir</a>
+  </nav>
+  <div class="avisos" id="avisos" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

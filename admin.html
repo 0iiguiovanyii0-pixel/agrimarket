@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Validación de productores | AgriMarket</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="admin.html" aria-label="AgriMarket, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2E6B3F"/><path d="M11 29c0-10 7-17 18-17 0 11-7 18-17 18" fill="#9FD3A4"/><path d="M11 29l10-10" stroke="#1B4229" stroke-width="2.4" stroke-linecap="round"/></svg><span>Agri<em>Market</em></span></a>
+      <nav class="nav-principal" aria-label="Navegación principal">
+          <a href="admin.html" class="activo" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 19c1-3.5 3.6-5 6.5-5s5.5 1.5 6.5 5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14c2 .6 3.2 2.3 3.6 5"/></svg> Validación <span class="contador">3</span></a>
+          <a href="admin-reportes.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><rect x="5" y="11" width="3" height="6"/><rect x="10.5" y="5" width="3" height="12"/><rect x="16" y="8" width="3" height="9"/></svg> Reportes</a>
+      </nav>
+      <div class="acciones-encabezado">
+        <span class="usuario-chip"><span class="avatar maiz">AD</span>Administrador</span>
+        <a class="btn btn-texto solo-escritorio" href="index.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg> Salir</a>
+        <button class="btn-menu" type="button" data-menu="menu-movil" aria-expanded="false" aria-label="Abrir menú"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      </div>
+    </div>
+    <nav class="menu-movil" id="menu-movil" aria-label="Menú">
+      <a href="admin.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 19c1-3.5 3.6-5 6.5-5s5.5 1.5 6.5 5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14c2 .6 3.2 2.3 3.6 5"/></svg> Validación</a>
+      <a href="admin-reportes.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><rect x="5" y="11" width="3" height="6"/><rect x="10.5" y="5" width="3" height="12"/><rect x="16" y="8" width="3" height="9"/></svg> Reportes</a>
+      <a href="index.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg> Cerrar sesión</a>
+    </nav>
+  </header>
+
+  <main class="pagina">
+    <div class="contenedor">
+      <div class="titulo-pagina animar"><h1>Validación de productores</h1><p>Revisa que cada productor sea de la Sabana antes de aprobarlo. Hasta que lo apruebes no puede publicar.</p></div>
+      <div class="resumen mb-5">
+        <div class="dato destacado"><div class="numero" data-contar="3" id="pendientes">3</div><div class="etiqueta-dato">Pendientes de revisión</div></div>
+        <div class="dato"><div class="numero" data-contar="14" id="aprobados">14</div><div class="etiqueta-dato">Productores aprobados</div></div>
+        <div class="dato"><div class="numero" data-contar="38">38</div><div class="etiqueta-dato">Publicaciones activas</div></div>
+        <div class="dato"><div class="numero" data-contar="21">21</div><div class="etiqueta-dato">Solicitudes esta semana</div></div>
+      </div>
+      <h2>Registros pendientes</h2>
+      <div class="tabla-envoltura mb-5">
+        <table class="tabla">
+          <thead><tr><th>Productor</th><th>Municipio</th><th>Celular</th><th>Registro</th><th>Acciones</th></tr></thead>
+          <tbody>
+            <tr data-nombre="Carlos Andrés Mora">
+              <td data-label="Productor"><strong>Carlos Andrés Mora</strong><br><span class="texto-suave">Finca La Cumbre</span></td>
+              <td data-label="Municipio">Zipaquirá</td>
+              <td data-label="Celular">312 555 0198</td>
+              <td data-label="Registro">5 nov. 2026</td>
+              <td class="acciones-celda"><div class="item-acciones"><button class="btn btn-primario btn-sm" type="button" data-aprobar><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Aprobar</button><button class="btn btn-peligro btn-sm" type="button" data-rechazar-registro>Rechazar</button></div></td>
+            </tr>
+            <tr data-nombre="Gloria Inés Bernal">
+              <td data-label="Productor"><strong>Gloria Inés Bernal</strong><br><span class="texto-suave">Granja Los Alisos</span></td>
+              <td data-label="Municipio">Sopó</td>
+              <td data-label="Celular">301 777 4410</td>
+              <td data-label="Registro">6 nov. 2026</td>
+              <td class="acciones-celda"><div class="item-acciones"><button class="btn btn-primario btn-sm" type="button" data-aprobar><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Aprobar</button><button class="btn btn-peligro btn-sm" type="button" data-rechazar-registro>Rechazar</button></div></td>
+            </tr>
+            <tr data-nombre="Héctor Fabio Ríos">
+              <td data-label="Productor"><strong>Héctor Fabio Ríos</strong><br><span class="texto-suave">Sin nombre de finca</span></td>
+              <td data-label="Municipio">Mosquera</td>
+              <td data-label="Celular">318 640 2233</td>
+              <td data-label="Registro">7 nov. 2026</td>
+              <td class="acciones-celda"><div class="item-acciones"><button class="btn btn-primario btn-sm" type="button" data-aprobar><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Aprobar</button><button class="btn btn-peligro btn-sm" type="button" data-rechazar-registro>Rechazar</button></div></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+  <div class="modal-fondo" id="modal-rechazo-registro" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-rechazo-registro-titulo">
+      <h2 id="modal-rechazo-registro-titulo">Rechazar registro</h2>
+      <p>Estás rechazando el registro de <strong id="nombre-rechazo">este productor</strong>. Le enviamos el motivo por correo.</p>
+      <div class="campo mb-0" id="campo-motivo">
+        <label for="motivo">Motivo del rechazo</label>
+        <textarea id="motivo" placeholder="Ej.: No pudimos confirmar que la finca esté en la Sabana."></textarea>
+        <p class="mensaje-error" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></svg> Escribe el motivo para poder rechazar el registro.</p>
+      </div>
+      <div class="modal-acciones">
+        <button class="btn btn-texto" type="button" data-cerrar>Cancelar</button>
+        <button class="btn btn-peligro" type="button" data-confirmar>Confirmar rechazo</button>
+      </div>
+    </div>
+  </div>
+  <div class="avisos" id="avisos" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

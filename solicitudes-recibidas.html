@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solicitudes recibidas | AgriMarket</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="con-nav-inferior">
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="panel-productor.html" aria-label="AgriMarket, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2E6B3F"/><path d="M11 29c0-10 7-17 18-17 0 11-7 18-17 18" fill="#9FD3A4"/><path d="M11 29l10-10" stroke="#1B4229" stroke-width="2.4" stroke-linecap="round"/></svg><span>Agri<em>Market</em></span></a>
+      <nav class="nav-principal" aria-label="Navegación principal">
+          <a href="panel-productor.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg> Panel</a>
+          <a href="mis-productos.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg> Mis productos</a>
+          <a href="solicitudes-recibidas.html" class="activo" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13"/><path d="M4 13v6h16v-6h-5l-1 2h-4l-1-2z"/></svg> Solicitudes <span class="contador">2</span></a>
+          <a href="mi-perfil.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg> Mi perfil</a>
+      </nav>
+      <div class="acciones-encabezado">
+        <span class="usuario-chip"><span class="avatar">RC</span>Rosa Elena</span>
+        <a class="btn btn-texto solo-escritorio" href="index.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg> Salir</a>
+        
+      </div>
+    </div>
+  </header>
+
+  <main class="pagina">
+    <div class="contenedor" style="max-width:960px">
+      <div class="titulo-pagina animar"><h1>Solicitudes recibidas</h1><p>Acepta solo lo que puedas entregar. Al aceptar, el comprador verá tu número de celular y se descuenta la cantidad de tu producto.</p></div>
+      <nav class="pestanas" aria-label="Filtrar solicitudes"><a class="activo" href="#">Nuevas (2)</a><a href="#">Aceptadas (6)</a><a href="#">Rechazadas (1)</a></nav>
+      <div class="lista">
+        <div data-solicitud data-comprador="Laura" data-cantidad="3 libras" data-producto="fresa" data-quedan="17 libras">
+        <article class="item">
+          <div class="item-cabeza">
+            <span class="miniatura"><img class="foto" src="img/fotos/fresa.jpg" alt="" loading="lazy"></span>
+            <div>
+              <p class="item-titulo">Fresa · 3 libras</p>
+              <div class="item-datos"><span>Laura G. · Suba</span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> Hoy, 10:42 a. m.</span><span>Total aprox. <strong>$22.500</strong></span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg> Recoger en la finca</span></div>
+            </div>
+          </div>
+          <div class="item-acciones"><span class="estado pendiente">Nueva</span><button class="btn btn-primario btn-sm" type="button" data-aceptar><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Aceptar</button><button class="btn btn-peligro btn-sm" type="button" data-rechazar>Rechazar</button></div><p class="mensaje-cliente ancho-completo">“¿Puedo recoger el sábado en la mañana en la finca?”</p><div class="contacto-revelado ancho-completo" hidden><div style="flex:1;min-width:220px"><strong>Datos del comprador</strong><br>Laura Gómez <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> 300 845 1290</div><button class="btn btn-whatsapp" type="button" data-whatsapp="Hola, Laura. Soy Rosa Elena, de la Finca El Arrayán en Tabio. Acepté tu solicitud de 3 libras de fresa en AgriMarket. Sí puedes recoger el sábado entre 8 a. m. y 12 m. ¿Te queda bien?"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9.2 9c.3 2.6 2.2 4.6 4.8 5.1l1.2-1.3-1.7-1-.9.8c-.8-.4-1.4-1-1.8-1.8l.8-.9-1-1.7z"/></svg> Escribir a Laura</button></div>
+        </article>
+        </div>
+        <div data-solicitud data-comprador="Camilo" data-cantidad="2 libras" data-producto="mora de Castilla" data-quedan="10 libras">
+        <article class="item">
+          <div class="item-cabeza">
+            <span class="miniatura"><img class="foto" src="img/fotos/mora.jpg" alt="" loading="lazy"></span>
+            <div>
+              <p class="item-titulo">Mora de Castilla · 2 libras</p>
+              <div class="item-datos"><span>Camilo R. · Chapinero</span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> Ayer, 6:15 p. m.</span><span>Total aprox. <strong>$12.000</strong></span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg> Punto de encuentro</span></div>
+            </div>
+          </div>
+          <div class="item-acciones"><span class="estado pendiente">Nueva</span><button class="btn btn-primario btn-sm" type="button" data-aceptar><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Aceptar</button><button class="btn btn-peligro btn-sm" type="button" data-rechazar>Rechazar</button></div><div class="contacto-revelado ancho-completo" hidden><div style="flex:1;min-width:220px"><strong>Datos del comprador</strong><br>Camilo Rodríguez <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> 316 402 7781</div><button class="btn btn-whatsapp" type="button" data-whatsapp="Hola, Camilo. Soy Rosa Elena, de AgriMarket. Acepté tu solicitud de 2 libras de mora. Nos vemos el sábado a las 2 p. m. en el Portal Norte. ¿Te sirve?"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9.2 9c.3 2.6 2.2 4.6 4.8 5.1l1.2-1.3-1.7-1-.9.8c-.8-.4-1.4-1-1.8-1.8l.8-.9-1-1.7z"/></svg> Escribir a Camilo</button></div>
+        </article>
+        </div>
+        <article class="item">
+          <div class="item-cabeza">
+            <span class="miniatura"><img class="foto" src="img/fotos/fresa.jpg" alt="" loading="lazy"></span>
+            <div>
+              <p class="item-titulo">Fresa · 5 libras</p>
+              <div class="item-datos"><span>Diana Patricia Peña · Usaquén</span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> 2 de noviembre</span><span>Total aprox. <strong>$37.500</strong></span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg> Domicilio</span></div>
+            </div>
+          </div>
+          <div class="item-acciones"><span class="estado aceptada">Aceptada</span></div><div class="contacto-revelado ancho-completo"><div style="flex:1;min-width:220px"><strong>Datos del comprador</strong><br>Diana Patricia Peña <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> 315 222 9087</div><button class="btn btn-whatsapp" type="button" data-whatsapp="Hola, Diana. Soy Rosa Elena, de AgriMarket. Te escribo por las 5 libras de fresa que acepté."><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9.2 9c.3 2.6 2.2 4.6 4.8 5.1l1.2-1.3-1.7-1-.9.8c-.8-.4-1.4-1-1.8-1.8l.8-.9-1-1.7z"/></svg> Escribir a Diana</button></div>
+        </article>
+      </div>
+    </div>
+  </main>
+  <nav class="nav-inferior" aria-label="Navegación rápida">
+    <a href="panel-productor.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Panel</a>
+    <a href="mis-productos.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>Productos</a>
+    <a href="publicar-producto.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Publicar</a>
+    <a href="solicitudes-recibidas.html" class="activo" aria-current="page"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13"/><path d="M4 13v6h16v-6h-5l-1 2h-4l-1-2z"/></svg>Solicitudes<span class="contador">2</span></a>
+    <a href="mi-perfil.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Perfil</a>
+  </nav>
+  <div class="modal-fondo" id="modal-rechazar" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-rechazar-titulo">
+      <h2 id="modal-rechazar-titulo">¿Rechazar esta solicitud?</h2>
+      <p class="texto-suave">Puedes dejarle un mensaje al comprador para que sepa por qué. Es opcional.</p>
+      <div class="razones">
+        <button class="chip" type="button" data-razon="Esta semana no tengo esa cantidad.">No tengo esa cantidad</button>
+        <button class="chip" type="button" data-razon="Ese día no hago entregas.">No entrego ese día</button>
+        <button class="chip" type="button" data-razon="Ya se vendió todo, vuelve a pedir la otra semana.">Ya se vendió</button>
+      </div>
+      <label class="etiqueta" for="motivo-rechazo">Mensaje para el comprador <span class="opcional">(opcional)</span></label>
+      <textarea id="motivo-rechazo" placeholder="Ej.: Esta semana no tengo esa cantidad."></textarea>
+      <div class="modal-acciones">
+        <button class="btn btn-texto" type="button" data-cerrar>Volver</button>
+        <button class="btn btn-peligro" type="button" data-confirmar>Rechazar solicitud</button>
+      </div>
+    </div>
+  </div>
+  <div class="modal-fondo" id="modal-whatsapp" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-whatsapp-titulo">
+      <h2 id="modal-whatsapp-titulo">Escribir por WhatsApp</h2>
+      <p class="texto-suave">Se abrirá WhatsApp con este mensaje listo para enviar. Puedes cambiarlo antes.</p><div class="vista-whatsapp"><p class="burbuja mb-0" id="texto-whatsapp"></p></div>
+      <div class="modal-acciones">
+        <button class="btn btn-texto" type="button" data-cerrar>Cerrar</button>
+        <button class="btn btn-whatsapp" type="button" data-confirmar><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9.2 9c.3 2.6 2.2 4.6 4.8 5.1l1.2-1.3-1.7-1-.9.8c-.8-.4-1.4-1-1.8-1.8l.8-.9-1-1.7z"/></svg> Abrir WhatsApp</button>
+      </div>
+    </div>
+  </div>
+  <div class="avisos" id="avisos" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

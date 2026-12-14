@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi perfil | AgriMarket</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="con-nav-inferior">
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="panel-productor.html" aria-label="AgriMarket, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2E6B3F"/><path d="M11 29c0-10 7-17 18-17 0 11-7 18-17 18" fill="#9FD3A4"/><path d="M11 29l10-10" stroke="#1B4229" stroke-width="2.4" stroke-linecap="round"/></svg><span>Agri<em>Market</em></span></a>
+      <nav class="nav-principal" aria-label="Navegación principal">
+          <a href="panel-productor.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg> Panel</a>
+          <a href="mis-productos.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg> Mis productos</a>
+          <a href="solicitudes-recibidas.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13"/><path d="M4 13v6h16v-6h-5l-1 2h-4l-1-2z"/></svg> Solicitudes <span class="contador">2</span></a>
+          <a href="mi-perfil.html" class="activo" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg> Mi perfil</a>
+      </nav>
+      <div class="acciones-encabezado">
+        <span class="usuario-chip"><span class="avatar">RC</span>Rosa Elena</span>
+        <a class="btn btn-texto solo-escritorio" href="index.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg> Salir</a>
+        
+      </div>
+    </div>
+  </header>
+
+  <main class="pagina">
+    <div class="contenedor" style="max-width:880px">
+      <div class="titulo-pagina titulo-con-accion animar">
+        <div><h1 class="mb-0">Mi perfil</h1><p>Esto lo ven los compradores. Una buena descripción genera confianza.</p></div>
+        <a class="btn btn-secundario" href="productor-rosa.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> Ver mi perfil público</a>
+      </div>
+      <form class="tarjeta animar" style="--retraso:.08s" id="form-perfil">
+        <div class="perfil-cubierta mb-4"><img src="img/fotos/finca-rosa.jpg" alt="Foto de la finca"></div>
+        <div class="productor-tarjeta mb-5 wrap">
+          <span class="avatar grande">RC</span>
+          <div class="flex wrap gap-2"><button class="btn btn-secundario btn-sm" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg> Cambiar foto de perfil</button><button class="btn btn-secundario btn-sm" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg> Cambiar foto de la finca</button></div>
+        </div>
+        <div class="campo"><label for="finca">Nombre de la finca</label><input id="finca" type="text" value="Finca El Arrayán"></div>
+        <div class="fila-campos">
+          <div class="campo"><label for="mun2">Municipio</label><select id="mun2"><option>Cajicá</option><option>Chía</option><option>Cota</option><option>Facatativá</option><option>Funza</option><option>Madrid</option><option>Mosquera</option><option>Sopó</option><option>Subachoque</option><option selected>Tabio</option><option>Tenjo</option><option>Zipaquirá</option></select></div>
+          <div class="campo"><label for="ver2">Vereda <span class="opcional">(opcional)</span></label><input id="ver2" type="text" value="Río Frío"></div>
+        </div>
+        <div class="campo"><label for="sobre">Sobre la finca</label><textarea id="sobre" style="min-height:140px">Somos una finca familiar de dos hectáreas. Cultivamos fresa en invernadero desde hace doce años y mora y uchuva al aire libre. Recogemos dos veces por semana y vendemos sobre todo a vecinos de Tabio y a la asociación de productores del municipio.</textarea></div>
+        <div class="campo"><span class="etiqueta">¿Qué cultivas?</span><div class="chips wrap"><button class="chip activo" type="button" data-alternar-chip aria-pressed="true">Fresa</button><button class="chip activo" type="button" data-alternar-chip aria-pressed="true">Mora</button><button class="chip activo" type="button" data-alternar-chip aria-pressed="true">Uchuva</button><button class="chip activo" type="button" data-alternar-chip aria-pressed="true">Hierbas aromáticas</button><button class="chip" type="button" data-alternar-chip aria-pressed="false">Papa</button><button class="chip" type="button" data-alternar-chip aria-pressed="false">Hortalizas</button><button class="chip" type="button" data-alternar-chip aria-pressed="false">Huevos</button><button class="chip" type="button" data-alternar-chip aria-pressed="false">Lácteos</button></div></div>
+        <div class="campo"><span class="etiqueta">¿Cómo entregas?</span><div class="opciones-entrega"><label class="opcion-entrega"><input type="checkbox" checked><div><strong>Recoger en la finca</strong><span>Vereda Río Frío, Tabio · sábados de 8 a. m. a 12 m.</span></div></label><label class="opcion-entrega"><input type="checkbox" checked><div><strong>Punto de encuentro en Bogotá</strong><span>Portal Norte · sábados a las 2 p. m.</span></div></label><label class="opcion-entrega"><input type="checkbox" checked><div><strong>Domicilio</strong><span>Norte de Bogotá y Chía · el costo se acuerda por WhatsApp</span></div></label></div></div>
+        <button class="btn btn-primario btn-grande" type="submit">Guardar cambios</button>
+      </form>
+    </div>
+  </main>
+  <nav class="nav-inferior" aria-label="Navegación rápida">
+    <a href="panel-productor.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Panel</a>
+    <a href="mis-productos.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>Productos</a>
+    <a href="publicar-producto.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Publicar</a>
+    <a href="solicitudes-recibidas.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13"/><path d="M4 13v6h16v-6h-5l-1 2h-4l-1-2z"/></svg>Solicitudes<span class="contador">2</span></a>
+    <a href="mi-perfil.html" class="activo" aria-current="page"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Perfil</a>
+  </nav>
+  <div class="avisos" id="avisos" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel | AgriMarket</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="con-nav-inferior">
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="panel-productor.html" aria-label="AgriMarket, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2E6B3F"/><path d="M11 29c0-10 7-17 18-17 0 11-7 18-17 18" fill="#9FD3A4"/><path d="M11 29l10-10" stroke="#1B4229" stroke-width="2.4" stroke-linecap="round"/></svg><span>Agri<em>Market</em></span></a>
+      <nav class="nav-principal" aria-label="Navegación principal">
+          <a href="panel-productor.html" class="activo" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg> Panel</a>
+          <a href="mis-productos.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg> Mis productos</a>
+          <a href="solicitudes-recibidas.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13"/><path d="M4 13v6h16v-6h-5l-1 2h-4l-1-2z"/></svg> Solicitudes <span class="contador">2</span></a>
+          <a href="mi-perfil.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg> Mi perfil</a>
+      </nav>
+      <div class="acciones-encabezado">
+        <span class="usuario-chip"><span class="avatar">RC</span>Rosa Elena</span>
+        <a class="btn btn-texto solo-escritorio" href="index.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg> Salir</a>
+        
+      </div>
+    </div>
+  </header>
+
+  <main class="pagina">
+    <div class="contenedor">
+      <div class="titulo-pagina titulo-con-accion animar">
+        <div>
+          <h1 class="mb-0">Hola, Rosa Elena</h1>
+          <p>Este es el resumen de tu finca en AgriMarket. <span class="estado aprobado">Cuenta aprobada</span></p>
+        </div>
+        <a class="btn btn-primario btn-grande" href="publicar-producto.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Publicar un producto</a>
+      </div>
+
+      <div class="resumen mb-5">
+        <a class="dato destacado" href="solicitudes-recibidas.html" style="text-decoration:none"><div class="numero" data-contar="2">2</div><div class="etiqueta-dato">Solicitudes nuevas</div></a>
+        <div class="dato"><div class="numero" data-contar="2">2</div><div class="etiqueta-dato">Productos activos</div></div>
+        <div class="dato"><div class="numero" data-contar="6">6</div><div class="etiqueta-dato">Solicitudes aceptadas este mes</div></div>
+        <div class="dato"><div class="numero" data-contar="1">1</div><div class="etiqueta-dato">Producto agotado</div></div>
+      </div>
+
+      <div class="panel-grid">
+        <section class="tarjeta">
+          <div class="seccion-titulo"><h2>Solicitudes nuevas</h2><a href="solicitudes-recibidas.html">Ver todas</a></div>
+          <div class="lista">
+            <article class="item">
+              <div>
+                <p class="item-titulo">Fresa · 3 libras</p>
+                <div class="item-datos"><span>Laura G. · Suba</span><span>Hoy, 10:42 a. m.</span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg> Recoger en la finca</span></div>
+                <p class="mensaje-cliente mt-2">“¿Puedo recoger el sábado en la mañana en la finca?”</p>
+              </div>
+              <div class="item-acciones"><a class="btn btn-primario btn-sm" href="solicitudes-recibidas.html">Revisar</a></div>
+            </article>
+            <article class="item">
+              <div>
+                <p class="item-titulo">Mora de Castilla · 2 libras</p>
+                <div class="item-datos"><span>Camilo R. · Chapinero</span><span>Ayer, 6:15 p. m.</span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg> Punto de encuentro</span></div>
+              </div>
+              <div class="item-acciones"><a class="btn btn-primario btn-sm" href="solicitudes-recibidas.html">Revisar</a></div>
+            </article>
+          </div>
+        </section>
+        <section class="tarjeta">
+          <div class="seccion-titulo"><h2>Mis productos</h2><a href="mis-productos.html">Gestionar</a></div>
+          <div class="lista">
+            <div class="item-cabeza"><span class="miniatura"><img class="foto" src="img/fotos/fresa.jpg" alt="" loading="lazy"></span><div style="flex:1"><p class="item-titulo">Fresa</p><span class="texto-suave">20 libras</span></div><span class="estado activo">Activo</span></div>
+            <div class="item-cabeza"><span class="miniatura"><img class="foto" src="img/fotos/mora.jpg" alt="" loading="lazy"></span><div style="flex:1"><p class="item-titulo">Mora de Castilla</p><span class="texto-suave">12 libras</span></div><span class="estado activo">Activo</span></div>
+            <div class="item-cabeza"><span class="miniatura"><img class="foto" src="img/fotos/uchuva.jpg" alt="" loading="lazy"></span><div style="flex:1"><p class="item-titulo">Uchuva</p><span class="texto-suave">0 libras</span></div><span class="estado agotado">Agotado</span></div>
+          </div>
+          <div class="aviso aviso-pendiente mt-4 mb-0"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></svg><p>Mantén la cantidad al día para no recibir pedidos que no puedes atender.</p></div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <nav class="nav-inferior" aria-label="Navegación rápida">
+    <a href="panel-productor.html" class="activo" aria-current="page"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Panel</a>
+    <a href="mis-productos.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>Productos</a>
+    <a href="publicar-producto.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Publicar</a>
+    <a href="solicitudes-recibidas.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13"/><path d="M4 13v6h16v-6h-5l-1 2h-4l-1-2z"/></svg>Solicitudes<span class="contador">2</span></a>
+    <a href="mi-perfil.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Perfil</a>
+  </nav>
+  <div class="avisos" id="avisos" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

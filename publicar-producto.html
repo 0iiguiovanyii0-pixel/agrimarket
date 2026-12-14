@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Publicar producto | AgriMarket</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="con-nav-inferior">
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="panel-productor.html" aria-label="AgriMarket, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2E6B3F"/><path d="M11 29c0-10 7-17 18-17 0 11-7 18-17 18" fill="#9FD3A4"/><path d="M11 29l10-10" stroke="#1B4229" stroke-width="2.4" stroke-linecap="round"/></svg><span>Agri<em>Market</em></span></a>
+      <nav class="nav-principal" aria-label="Navegación principal">
+          <a href="panel-productor.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg> Panel</a>
+          <a href="mis-productos.html" class="activo" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg> Mis productos</a>
+          <a href="solicitudes-recibidas.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13"/><path d="M4 13v6h16v-6h-5l-1 2h-4l-1-2z"/></svg> Solicitudes <span class="contador">2</span></a>
+          <a href="mi-perfil.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg> Mi perfil</a>
+      </nav>
+      <div class="acciones-encabezado">
+        <span class="usuario-chip"><span class="avatar">RC</span>Rosa Elena</span>
+        <a class="btn btn-texto solo-escritorio" href="index.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg> Salir</a>
+        
+      </div>
+    </div>
+  </header>
+
+  <main class="pagina">
+    <div class="contenedor">
+      <nav class="migas" aria-label="Ruta"><a href="panel-productor.html">Panel</a> / <a href="mis-productos.html">Mis productos</a> / <span>Publicar</span></nav>
+      <div class="titulo-pagina animar"><h1>Publicar un producto</h1><p>Son tres pasos y te toma menos de 5 minutos.</p></div>
+      <div class="publicar-grid">
+        <form class="tarjeta animar" style="--retraso:.08s" id="form-publicar" novalidate>
+          <h2 class="flex gap-3 centro-v"><span class="num-paso">1</span> ¿Qué vas a vender?</h2>
+          <div class="campo" id="campo-nom"><label for="nom">Nombre del producto</label><input id="nom" type="text" placeholder="Ej.: Fresa"><p class="mensaje-error" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></svg> Escribe el nombre del producto.</p></div>
+          <div class="campo"><label for="cat">Categoría</label><select id="cat"><option value="">Elige una categoría</option><option>Frutas</option><option>Verduras y hortalizas</option><option>Tubérculos</option><option>Granos</option><option>Lácteos</option><option>Huevos</option><option>Hierbas aromáticas</option></select></div>
+          <div class="campo"><label for="desc">Descripción corta <span class="opcional">(opcional)</span></label><textarea id="desc" maxlength="300" placeholder="Ej.: Fresa cultivada en invernadero. Se cosecha los martes y viernes."></textarea><span class="ayuda"><span id="contador-desc">0</span> de 300 caracteres. Cuenta cómo lo cultivas y cuándo cosechas.</span></div>
+
+          <h2 class="flex gap-3 centro-v mt-5"><span class="num-paso">2</span> Precio y cantidad</h2>
+          <div class="fila-campos">
+            <div class="campo" id="campo-pre"><label for="pre">Precio en pesos</label><input id="pre" type="text" inputmode="numeric" placeholder="Ej.: 7500"><p class="mensaje-error" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></svg> Escribe un precio mayor que cero, solo con números.</p></div>
+            <div class="campo"><label for="uni">Se vende por</label><select id="uni"><option>Kilo</option><option selected>Libra</option><option>Unidad</option><option>Docena</option><option>Atado</option><option>Bulto</option></select></div>
+          </div>
+          <div class="campo" id="campo-disp"><label for="disp">Cantidad disponible</label><input id="disp" type="number" min="0" placeholder="Ej.: 20"><span class="ayuda">Cuando llegue a 0, el producto se oculta solo del catálogo.</span><p class="mensaje-error" hidden><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></svg> Escribe cuántas unidades tienes, con un número mayor que cero.</p></div>
+
+          <h2 class="flex gap-3 centro-v mt-5"><span class="num-paso">3</span> Foto <span class="opcional" style="font-size:16px;font-weight:400">(opcional)</span></h2>
+          <div class="subir-foto mb-5" id="zona-foto">
+            <img id="foto-elegida" alt="Foto elegida" hidden>
+            <div id="texto-foto">
+              <svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+              <p class="mb-0"><strong style="color:var(--texto)">Toma una foto o elige una de tu celular</strong></p>
+              <p class="mb-0">JPG o PNG. Si no subes foto usamos una imagen de la categoría.</p>
+            </div>
+            <p class="mensaje-error" id="error-foto" hidden style="justify-content:center"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></svg> Ese archivo no es una foto JPG o PNG.</p>
+            <label class="btn btn-secundario mt-4" for="archivo-foto"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg> <span id="boton-foto">Elegir foto</span></label>
+            <input id="archivo-foto" type="file" accept="image/jpeg,image/png">
+          </div>
+          <div class="flex wrap gap-3">
+            <button class="btn btn-primario btn-grande" type="submit">Publicar producto</button>
+            <a class="btn btn-texto" href="mis-productos.html">Cancelar</a>
+          </div>
+        </form>
+        <aside class="pegajoso animar" style="--retraso:.16s">
+          <h2>Así lo verán los compradores</h2>
+          <div id="vista-previa">
+          <div class="producto">
+          <div class="producto-img" id="prev-fondo" style="--fondo:#F2F7F0"><img id="prev-img" src="img/brote.svg" alt=""></div>
+          <div class="producto-cuerpo">
+            <h3 id="prev-nombre">Nombre del producto</h3>
+            <div class="precio"><span id="prev-precio">$0</span> <small>/ <span id="prev-unidad">libra</span></small></div>
+            <div class="meta"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Tabio</div>
+            <div class="meta"><span class="verificado"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span> Rosa Elena Cárdenas</div>
+            <div class="meta"><span id="prev-disp">0 libras</span>&nbsp;disponibles</div>
+          </div>
+        </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <nav class="nav-inferior" aria-label="Navegación rápida">
+    <a href="panel-productor.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Panel</a>
+    <a href="mis-productos.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>Productos</a>
+    <a href="publicar-producto.html" class="activo" aria-current="page"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Publicar</a>
+    <a href="solicitudes-recibidas.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13"/><path d="M4 13v6h16v-6h-5l-1 2h-4l-1-2z"/></svg>Solicitudes<span class="contador">2</span></a>
+    <a href="mi-perfil.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Perfil</a>
+  </nav>
+  <div class="avisos" id="avisos" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

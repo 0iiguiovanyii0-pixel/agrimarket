@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guía de estilos | AgriMarket</title><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>
+  body { background: var(--crema); }
+  .guia { max-width: 1200px; margin: 0 auto; padding: 48px 24px 80px; }
+  .guia-portada { background: var(--verde-900); color: #fff; border-radius: 20px; padding: 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; margin-bottom: 40px; }
+  .guia-portada h1 { color: #fff; margin: 0; }
+  .guia-portada p { color: #CFE0CC; margin: 6px 0 0; }
+  .guia-portada .logo { color: #fff; font-size: 30px; } .guia-portada .logo em { color: #9FD3A4; } .guia-portada .logo svg { width: 52px; height: 52px; }
+  .bloque { background: #fff; border: 1px solid var(--borde); border-radius: 16px; padding: 32px; margin-bottom: 28px; }
+  .bloque > h2 { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+  .bloque > h2 span { width: 34px; height: 34px; border-radius: 50%; background: var(--verde-100); color: var(--verde-900); display: inline-flex; align-items: center; justify-content: center; font-size: 17px; }
+  .bloque h3:not(.producto-cuerpo h3, .productor-card h3) { margin-top: 20px; color: var(--texto-suave); font-size: 16px; text-transform: uppercase; letter-spacing: .06em; }
+  .muestras { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 16px; }
+  .muestra { display: flex; flex-direction: column; gap: 2px; }
+  .muestra .chip-color { height: 84px; border-radius: 12px; border: 1px solid rgba(0,0,0,.08); display: flex; align-items: flex-end; padding: 8px 10px; font-weight: 800; margin-bottom: 6px; }
+  .muestra code { color: var(--texto-suave); font-size: 16px; } .muestra span { color: var(--texto-suave); font-size: 16px; line-height: 1.35; }
+  .fila-demo { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 14px; }
+  .tipo-fila { display: grid; grid-template-columns: 220px 1fr; gap: 16px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid var(--neutro-100); }
+  .tipo-fila small { color: var(--texto-suave); font-size: 16px; }
+  .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: start; }
+  .iconos { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 12px; }
+  .icono-muestra { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 6px; border: 1px solid var(--neutro-100); border-radius: 10px; color: var(--texto); }
+  .icono-muestra span { font-size: 16px; color: var(--texto-suave); }
+  .espacios div { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  .espacios i { display: inline-block; height: 18px; background: var(--tierra-600); border-radius: 3px; opacity: .8; }
+  .reticula { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; height: 90px; }
+  .reticula div { background: rgba(46,107,63,.14); border-radius: 4px; }
+  .reticula.movil { grid-template-columns: repeat(4, 1fr); gap: 16px; width: 360px; }
+  .demo-foco { border-color: var(--verde-700) !important; box-shadow: 0 0 0 3px var(--verde-100); }
+  .modal-estatico { position: static; animation: none; box-shadow: var(--sombra-alta); }
+  .toast-estatico { animation: none; max-width: 460px; }
+  .nav-inferior.estatica { position: static; border: 1px solid var(--borde); border-radius: 12px; max-width: 420px; display: grid !important; }
+  .tabla-mov td, .tabla-mov th { padding: 10px 14px; }
+  .tabla-mov code { font-size: 16px; }
+</style></head>
+<body class="sin-animacion">
+<main class="guia">
+  <div class="guia-portada">
+    <div><a class="logo" href="index.html" aria-label="AgriMarket, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2E6B3F"/><path d="M11 29c0-10 7-17 18-17 0 11-7 18-17 18" fill="#9FD3A4"/><path d="M11 29l10-10" stroke="#1B4229" stroke-width="2.4" stroke-linecap="round"/></svg><span>Agri<em>Market</em></span></a><p>Guía de estilos visual (UI Kit) · Versión 2 · Noviembre de 2026</p></div>
+    <div><h1 style="font-size:28px">Sistema de diseño</h1><p>Colores, tipografía, componentes y movimiento de la interfaz.</p></div>
+  </div>
+
+  <section class="bloque"><h2><span>1</span>Color</h2>
+    <p class="texto-suave">El número en cada muestra es el contraste con el texto que se usa encima. Todo el texto cumple el nivel AA de WCAG 2.1 (mínimo 4,5:1).</p>
+    <h3>Marca</h3><div class="muestras"><div class="muestra"><div class="chip-color" style="background:#1B4229;color:#FFFFFF">11.3:1</div>
+        <strong>Verde 900</strong><code>#1B4229</code><span>Portada, pie de página, textos sobre fondos claros</span></div><div class="muestra"><div class="chip-color" style="background:#2E6B3F;color:#FFFFFF">6.4:1</div>
+        <strong>Verde 700</strong><code>#2E6B3F</code><span>Color primario: botones, enlaces, estados activos</span></div><div class="muestra"><div class="chip-color" style="background:#3A7D4C;color:#FFFFFF">5.0:1</div>
+        <strong>Verde 600</strong><code>#3A7D4C</code><span>Bordes al pasar el cursor</span></div><div class="muestra"><div class="chip-color" style="background:#E4EFE3;color:#1E261F">13.1:1</div>
+        <strong>Verde 100</strong><code>#E4EFE3</code><span>Fondos de chips activos y números de paso</span></div><div class="muestra"><div class="chip-color" style="background:#F2F7F0;color:#1E261F">14.3:1</div>
+        <strong>Verde 50</strong><code>#F2F7F0</code><span>Fondos suaves y zonas de carga</span></div></div><h3>Acento</h3><div class="muestras"><div class="muestra"><div class="chip-color" style="background:#A84B17;color:#FFFFFF">5.7:1</div>
+        <strong>Tierra 600</strong><code>#A84B17</code><span>Precios, contadores de notificación</span></div><div class="muestra"><div class="chip-color" style="background:#F8E6DA;color:#1E261F">12.8:1</div>
+        <strong>Tierra 100</strong><code>#F8E6DA</code><span>Fondo de la etiqueta Agotado</span></div><div class="muestra"><div class="chip-color" style="background:#E9B949;color:#1E261F">8.5:1</div>
+        <strong>Maíz 400</strong><code>#E9B949</code><span>Botón claro sobre la portada, foco del teclado</span></div><div class="muestra"><div class="chip-color" style="background:#FFF3D1;color:#1E261F">14.0:1</div>
+        <strong>Maíz 100</strong><code>#FFF3D1</code><span>Fondos de avisos pendientes</span></div></div><h3>Neutros</h3><div class="muestras"><div class="muestra"><div class="chip-color" style="background:#FAF7F0;color:#1E261F">14.5:1</div>
+        <strong>Crema</strong><code>#FAF7F0</code><span>Fondo general de la página</span></div><div class="muestra"><div class="chip-color" style="background:#FFFFFF;color:#1E261F">15.5:1</div>
+        <strong>Blanco</strong><code>#FFFFFF</code><span>Tarjetas y formularios</span></div><div class="muestra"><div class="chip-color" style="background:#DCD5C6;color:#1E261F">10.6:1</div>
+        <strong>Borde</strong><code>#DCD5C6</code><span>Bordes de tarjetas</span></div><div class="muestra"><div class="chip-color" style="background:#8C8574;color:#1E261F">4.2:1</div>
+        <strong>Borde fuerte</strong><code>#8C8574</code><span>Bordes de campos (contraste 3,7:1)</span></div><div class="muestra"><div class="chip-color" style="background:#545D54;color:#FFFFFF">6.8:1</div>
+        <strong>Texto suave</strong><code>#545D54</code><span>Textos secundarios</span></div><div class="muestra"><div class="chip-color" style="background:#1E261F;color:#FFFFFF">15.5:1</div>
+        <strong>Texto</strong><code>#1E261F</code><span>Títulos y texto principal</span></div></div><h3>Estados</h3><div class="muestras"><div class="muestra"><div class="chip-color" style="background:#2A7230;color:#FFFFFF">5.9:1</div>
+        <strong>Éxito</strong><code>#2A7230</code><span>Aceptada, activo, aprobado</span></div><div class="muestra"><div class="chip-color" style="background:#7A5600;color:#FFFFFF">6.6:1</div>
+        <strong>Pendiente</strong><code>#7A5600</code><span>Pendiente, nueva</span></div><div class="muestra"><div class="chip-color" style="background:#B3261E;color:#FFFFFF">6.5:1</div>
+        <strong>Error</strong><code>#B3261E</code><span>Rechazada, errores, acciones peligrosas</span></div><div class="muestra"><div class="chip-color" style="background:#1D5C86;color:#FFFFFF">7.2:1</div>
+        <strong>Información</strong><code>#1D5C86</code><span>Avisos informativos</span></div><div class="muestra"><div class="chip-color" style="background:#4F5650;color:#FFFFFF">7.6:1</div>
+        <strong>Neutro</strong><code>#4F5650</code><span>Cancelada, inactivo</span></div></div>
+  </section>
+
+  <section class="bloque"><h2><span>2</span>Tipografía</h2>
+    <p class="texto-suave">Nunito para títulos (redondeada y cercana) y Nunito Sans para textos (fácil de leer en celular). Ningún texto baja de 16 px.</p>
+    <div class="tipo-fila"><small>H1 · Nunito 800 · 32/40</small><h1 class="mb-0">Compra directo al productor</h1></div>
+    <div class="tipo-fila"><small>H2 · Nunito 800 · 22/28</small><h2 class="mb-0">Productos de esta semana</h2></div>
+    <div class="tipo-fila"><small>H3 · Nunito 700 · 19/24</small><h3 class="mb-0">Cómo puedes recibirlo</h3></div>
+    <div class="tipo-fila"><small>Precio · Nunito 800 · 22</small><div class="precio">$7.500 <small>/ libra</small></div></div>
+    <div class="tipo-fila"><small>Cuerpo · Nunito Sans 400 · 16/24</small><p class="mb-0">Fresa variedad Albión cultivada en invernadero. Se cosecha los martes y viernes.</p></div>
+    <div class="tipo-fila"><small>Etiqueta · Nunito Sans 700 · 16</small><span class="etiqueta mb-0">Nombre del producto</span></div>
+    <div class="tipo-fila"><small>Apoyo · Nunito Sans 400 · 16</small><span class="texto-suave">Cuando llegue a 0, el producto se oculta solo del catálogo.</span></div>
+  </section>
+
+  <section class="bloque"><h2><span>3</span>Botones</h2>
+    <p class="texto-suave">Altura mínima de 48 px (44 px en botones pequeños) para tocarlos fácil con el dedo. Al presionar se reducen un poco y el primario proyecta sombra al pasar el cursor.</p>
+    <div class="fila-demo"><button class="btn btn-primario">Enviar solicitud</button><button class="btn btn-secundario">Ver perfil</button><button class="btn btn-texto">Cancelar</button><button class="btn btn-peligro">Rechazar</button><button class="btn btn-whatsapp"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9.2 9c.3 2.6 2.2 4.6 4.8 5.1l1.2-1.3-1.7-1-.9.8c-.8-.4-1.4-1-1.8-1.8l.8-.9-1-1.7z"/></svg> Escribir por WhatsApp</button><button class="btn btn-claro">Ver productos</button></div>
+    <div class="fila-demo"><button class="btn btn-primario btn-grande"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Publicar un producto</button><button class="btn btn-primario btn-sm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Aceptar</button><button class="btn" disabled>Deshabilitado</button><button class="btn btn-primario" disabled style="background:var(--verde-700);color:#fff;opacity:.85"><span class="girador"></span> Enviando…</button></div>
+  </section>
+
+  <section class="bloque"><h2><span>4</span>Campos de formulario</h2>
+    <div class="tres">
+      <div class="campo"><label>Normal</label><input type="text" placeholder="Ej.: Fresa"></div>
+      <div class="campo"><label>Con foco</label><input class="demo-foco" type="text" value="Fresa"></div>
+      <div class="campo con-error"><label>Con error</label><input type="text" value="siete mil"><p class="mensaje-error"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></svg> Escribe un precio solo con números.</p></div>
+      <div class="campo"><label>Lista</label><select><option>Libra</option></select></div>
+      <div class="campo"><label>Deshabilitado</label><input type="text" value="Tabio" disabled style="background:var(--neutro-100)"></div>
+      <div class="campo"><label>Buscador</label><div class="campo-icono"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" placeholder="Buscar por nombre"></div></div>
+      <div class="campo"><label>Cantidad</label><div class="cantidad"><button type="button">−</button><input type="number" value="3"><button type="button">+</button></div></div>
+      <div class="campo"><label class="check"><input type="checkbox" checked> <span>Autorizo el tratamiento de mis datos personales.</span></label></div>
+      <div class="campo"><label class="opcion-entrega"><input type="radio" checked><div><strong>Recoger en la finca</strong><span>Sábados de 8 a. m. a 12 m.</span></div></label></div>
+    </div>
+  </section>
+
+  <section class="bloque"><h2><span>5</span>Etiquetas de estado, chips y avisos</h2>
+    <div class="fila-demo"><span class="estado pendiente">Pendiente</span><span class="estado aceptada">Aceptada</span><span class="estado rechazada">Rechazada</span><span class="estado cancelada">Cancelada</span><span class="estado activo">Activo</span><span class="estado inactivo">Inactivo</span><span class="estado agotado">Agotado</span><span class="verificado"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg> Productora verificada</span><span class="contador">2</span></div>
+    <div class="fila-demo"><span class="chip activo">Todas</span><span class="chip">Frutas</span><span class="chip">Verduras y hortalizas</span><span class="chip">Lácteos</span></div>
+    <div class="dos">
+      <div><div class="aviso aviso-info"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><p>El pago y la entrega se acuerdan por WhatsApp.</p></div><div class="aviso aviso-exito"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><p><strong>Fresa</strong> ya está publicada.</p></div></div>
+      <div><div class="aviso aviso-pendiente"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></svg><p>Mantén la cantidad al día.</p></div><div class="aviso aviso-error"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></svg><p>No pudimos enviar la solicitud. Intenta de nuevo.</p></div></div>
+    </div>
+    <div class="toast toast-estatico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Aceptaste la solicitud de Laura. Se descontaron 3 libras de fresa; te quedan 17 libras.</span></div>
+  </section>
+
+  <section class="bloque"><h2><span>6</span>Componentes</h2>
+    <div class="tres">
+      <div><h3>Tarjeta de producto</h3><a class="producto" href="producto-fresa.html" data-nombre="Fresa" data-cat="Frutas" data-mun="Tabio" data-precio="7500">
+          <div class="producto-img cargando-foto"><img class="foto" src="img/fotos/fresa.jpg" alt="Fresa" loading="lazy"><span class="etiqueta-foto"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Tabio</span></div>
+          <div class="producto-cuerpo">
+            <h3>Fresa</h3>
+            <div class="precio">$7.500 <small>/ libra</small></div>
+            <div class="meta"><span class="verificado"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span> Rosa Elena Cárdenas</div>
+            <div class="meta">20 libras disponibles</div>
+          </div>
+        </a></div>
+      <div><h3>Tarjeta de productor</h3><a class="productor-card" href="productor-rosa.html">
+            <div class="cubierta"><img src="img/fotos/finca-rosa.jpg" alt="" loading="lazy"></div>
+            <div class="cuerpo">
+              <span class="avatar ">RC</span>
+              <h3>Rosa Elena Cárdenas</h3>
+              <p class="meta mb-0"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Finca El Arrayán · Tabio</p>
+              <p class="verificado mb-0 mt-2"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg> Productora verificada</p>
+            </div>
+          </a></div>
+      <div><h3>Dato del panel</h3><div class="resumen" style="grid-template-columns:1fr 1fr"><div class="dato destacado"><div class="numero">2</div><div class="etiqueta-dato">Solicitudes nuevas</div></div><div class="dato"><div class="numero">6</div><div class="etiqueta-dato">Aceptadas este mes</div></div></div>
+        <h3>Pestañas</h3><nav class="pestanas"><a class="activo" href="#">Nuevas (2)</a><a href="#">Aceptadas (6)</a></nav></div>
+    </div>
+    <h3>Ítem de solicitud</h3>
+    <div class="lista"><article class="item">
+          <div class="item-cabeza">
+            <span class="miniatura"><img class="foto" src="img/fotos/fresa.jpg" alt="" loading="lazy"></span>
+            <div>
+              <p class="item-titulo">Fresa · 3 libras</p>
+              <div class="item-datos"><span>Laura G. · Suba</span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> Hoy, 10:42 a. m.</span><span>Total aprox. <strong>$22.500</strong></span><span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg> Recoger en la finca</span></div>
+            </div>
+          </div>
+          <div class="item-acciones"><span class="estado pendiente">Nueva</span><button class="btn btn-primario btn-sm"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> Aceptar</button><button class="btn btn-peligro btn-sm">Rechazar</button></div>
+        </article></div>
+    <div class="dos mt-5">
+      <div><h3>Ventana de confirmación</h3><div class="modal modal-estatico"><h2>¿Cancelar esta solicitud?</h2><p class="mb-0">La productora ya no la verá como pendiente.</p><div class="modal-acciones"><button class="btn btn-texto">No, volver</button><button class="btn btn-peligro">Sí, cancelar</button></div></div></div>
+      <div><h3>Navegación inferior (celular)</h3><nav class="nav-inferior estatica"><a class="activo" href="#"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Panel</a><a href="#"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>Productos</a><a href="#"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Publicar</a><a href="#"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13"/><path d="M4 13v6h16v-6h-5l-1 2h-4l-1-2z"/></svg>Solicitudes<span class="contador">2</span></a><a href="#"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Perfil</a></nav>
+        <h3>Encabezado</h3><div style="border:1px solid var(--borde);border-radius:12px;padding:12px 16px;display:flex;align-items:center;gap:16px;background:#fff"><a class="logo" href="index.html" aria-label="AgriMarket, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2E6B3F"/><path d="M11 29c0-10 7-17 18-17 0 11-7 18-17 18" fill="#9FD3A4"/><path d="M11 29l10-10" stroke="#1B4229" stroke-width="2.4" stroke-linecap="round"/></svg><span>Agri<em>Market</em></span></a><span class="usuario-chip" style="margin-left:auto"><span class="avatar">RC</span>Rosa Elena</span></div></div>
+    </div>
+  </section>
+
+  <section class="bloque"><h2><span>7</span>Iconografía</h2>
+    <p class="texto-suave">Íconos de línea de 24 × 24 px con trazo de 2 px y puntas redondeadas. Siempre van con texto al lado, nunca solos en acciones importantes.</p>
+    <div class="iconos"><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span>buscar</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>menu</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>usuario</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg><span>salir</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>ubicacion</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>check</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span>escudo</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>x</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>mas</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M14 6l4 4"/></svg><span>editar</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 6.1A9.8 9.8 0 0 1 12 6c5 0 9 6 9 6a17 17 0 0 1-3 3.4M6.6 6.6C4.3 8.2 3 12 3 12s4 6 9 6c1.6 0 3-.4 4.3-1.1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg><span>ocultar</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span>ver</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><span>inicio</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg><span>caja</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13"/><path d="M4 13v6h16v-6h-5l-1 2h-4l-1-2z"/></svg><span>bandeja</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10h14l-1.5 9h-11z"/><path d="M8 10l4-6 4 6"/><path d="M10 14v2M14 14v2"/></svg><span>canasta</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><rect x="5" y="11" width="3" height="6"/><rect x="10.5" y="5" width="3" height="12"/><rect x="16" y="8" width="3" height="9"/></svg><span>grafico</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 19c1-3.5 3.6-5 6.5-5s5.5 1.5 6.5 5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14c2 .6 3.2 2.3 3.6 5"/></svg><span>usuarios</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9.2 9c.3 2.6 2.2 4.6 4.8 5.1l1.2-1.3-1.7-1-.9.8c-.8-.4-1.4-1-1.8-1.8l.8-.9-1-1.7z"/></svg><span>whatsapp</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>telefono</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>info</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></svg><span>alerta</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>reloj</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>flecha</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>atras</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>camara</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19l8-8"/></svg><span>hoja</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16l-6 8v6l-4-2v-4z"/></svg><span>filtro</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>candado</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>correo</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>calendario</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span>camion</span></div><div class="icono-muestra"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg><span>mensaje</span></div></div>
+  </section>
+
+  <section class="bloque"><h2><span>8</span>Espaciado, bordes, sombras y retícula</h2>
+    <div class="dos">
+      <div class="espacios"><h3>Espaciado (múltiplos de 4)</h3>
+        <div><i style="width:4px"></i>4 px</div><div><i style="width:8px"></i>8 px</div><div><i style="width:12px"></i>12 px</div><div><i style="width:16px"></i>16 px</div><div><i style="width:24px"></i>24 px</div><div><i style="width:32px"></i>32 px</div><div><i style="width:48px"></i>48 px</div><div><i style="width:64px"></i>64 px</div></div>
+      <div><h3>Bordes y sombras</h3>
+        <div class="fila-demo"><div class="tarjeta" style="border-radius:8px;padding:16px">Radio 8</div><div class="tarjeta" style="padding:16px">Radio 12</div><div class="tarjeta" style="border-radius:999px;padding:12px 20px">Píldora</div></div>
+        <div class="fila-demo"><div class="tarjeta" style="padding:16px;box-shadow:none">Plana</div><div class="tarjeta" style="padding:16px">Sombra base</div><div class="tarjeta" style="padding:16px;box-shadow:var(--sombra-alta)">Sombra alta</div></div></div>
+    </div>
+    <h3>Retícula escritorio · 12 columnas · 1200 px · separación 24 px</h3><div class="reticula"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+    <h3>Retícula celular · 4 columnas · márgenes de 16 px</h3><div class="reticula movil"><div></div><div></div><div></div><div></div></div>
+    <p class="texto-suave mt-4 mb-0">Puntos de quiebre: celular hasta 767 px, tableta desde 768 px y escritorio desde 1024 px.</p>
+  </section>
+
+  <section class="bloque"><h2><span>9</span>Movimiento</h2>
+    <p class="texto-suave">Las animaciones son cortas y sirven para explicar qué pasó, no para adornar. Si la persona tiene activada la opción de reducir movimiento en su equipo, se desactivan.</p>
+    <table class="tabla tabla-mov"><thead><tr><th>Animación</th><th>Dónde</th><th>Duración y curva</th></tr></thead><tbody>
+      <tr><td>Entrada (aparecer hacia arriba)</td><td>Títulos, tarjetas y formularios al cargar</td><td><code>0,7 s · cubic-bezier(.2,.7,.2,1)</code></td></tr>
+      <tr><td>Aparición escalonada</td><td>Grillas de productos, listas y datos del panel</td><td><code>70 ms entre elementos</code></td></tr>
+      <tr><td>Elevación y acercamiento de foto</td><td>Tarjetas de producto y productor</td><td><code>0,45 s / 0,8 s</code></td></tr>
+      <tr><td>Ventana de confirmación</td><td>Cancelar, rechazar, actualizar cantidad</td><td><code>0,3 s · escala .94 → 1</code></td></tr>
+      <tr><td>Aviso emergente</td><td>Después de cada acción del productor y del comprador</td><td><code>0,35 s · se oculta a los 3,8 s</code></td></tr>
+      <tr><td>Conteo de números y barras</td><td>Panel del productor y reportes</td><td><code>0,9 s / 1,1 s</code></td></tr>
+      <tr><td>Chulo que se dibuja</td><td>Confirmación de solicitud enviada</td><td><code>0,6 s</code></td></tr>
+      <tr><td>Carga en botones</td><td>Enviar, ingresar, publicar</td><td><code>indicador giratorio 0,8 s</code></td></tr>
+    </tbody></table>
+  </section>
+</main>
+</body></html>

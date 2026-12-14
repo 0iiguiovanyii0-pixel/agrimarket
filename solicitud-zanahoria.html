@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enviar solicitud | AgriMarket</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="con-nav-inferior">
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="logo" href="catalogo-sesion.html" aria-label="AgriMarket, ir al inicio"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#2E6B3F"/><path d="M11 29c0-10 7-17 18-17 0 11-7 18-17 18" fill="#9FD3A4"/><path d="M11 29l10-10" stroke="#1B4229" stroke-width="2.4" stroke-linecap="round"/></svg><span>Agri<em>Market</em></span></a>
+      <nav class="nav-principal" aria-label="Navegación principal">
+          <a href="catalogo-sesion.html" class="activo" aria-current="page"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10h14l-1.5 9h-11z"/><path d="M8 10l4-6 4 6"/><path d="M10 14v2M14 14v2"/></svg> Productos</a>
+          <a href="mis-solicitudes.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13"/><path d="M4 13v6h16v-6h-5l-1 2h-4l-1-2z"/></svg> Mis solicitudes <span class="contador">1</span></a>
+      </nav>
+      <div class="acciones-encabezado">
+        <span class="usuario-chip"><span class="avatar tierra">LG</span>Laura</span>
+        <a class="btn btn-texto solo-escritorio" href="index.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg> Salir</a>
+        
+      </div>
+    </div>
+  </header>
+
+  <main class="pagina">
+    <div class="contenedor">
+      <nav class="migas" aria-label="Ruta"><a href="catalogo-sesion.html">Productos</a> / <a href="producto-zanahoria.html">Zanahoria</a> / <span>Solicitud</span></nav>
+      <div class="titulo-pagina animar"><h1>Enviar solicitud de compra</h1><p>Revisa la cantidad, elige cómo quieres recibirlo y, si quieres, deja un mensaje.</p></div>
+      <div class="panel-grid">
+        <form class="tarjeta animar" style="--retraso:.08s" action="solicitud-enviada-zanahoria.html" data-cargando="Enviando solicitud">
+          <div class="item-cabeza mb-5">
+            <span class="miniatura"><img class="foto" src="img/fotos/zanahoria.jpg" alt="" loading="lazy"></span>
+            <div>
+              <p class="item-titulo">Zanahoria</p>
+              <p class="mb-0"><span class="precio" style="font-size:19px">$2.800</span> <span class="texto-suave">/ kilo</span></p>
+              <p class="meta mb-0"><span class="verificado"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span> Luis Alberto Garzón · Facatativá</p>
+            </div>
+          </div>
+          <div class="campo">
+            <label for="cant">Cantidad (kilos)</label>
+            <div class="cantidad" data-precio="2800" data-total="total-sol" data-texto="cant-resumen" data-unidad="kilo" data-plural="kilos">
+              <button type="button" data-paso="menos" aria-label="Quitar una kilo">−</button>
+              <input id="cant" type="number" value="3" min="1" max="60">
+              <button type="button" data-paso="mas" aria-label="Agregar una kilo">+</button>
+            </div>
+            <span class="ayuda">Hay 60 kilos disponibles.</span>
+          </div>
+          <fieldset class="campo" style="border:0;padding:0;margin:0 0 16px">
+            <legend class="etiqueta">¿Cómo prefieres recibirlo?</legend>
+            <div class="opciones-entrega"><label class="opcion-entrega"><input type="radio" name="entrega" value="finca" checked><div><strong>Recoger en la finca</strong><span>Vereda La Tribuna, Facatativá</span></div></label><label class="opcion-entrega"><input type="radio" name="entrega" value="punto"><div><strong>Punto de encuentro en Bogotá</strong><span>Fontibón, cerca a la Calle 13 · sábados en la mañana</span></div></label></div>
+          </fieldset>
+          <div class="campo">
+            <label for="mensaje">Mensaje para el productor <span class="opcional">(opcional)</span></label>
+            <textarea id="mensaje" placeholder="Ej.: ¿Puedo recoger el sábado en la mañana?"></textarea>
+          </div>
+          <div class="aviso aviso-info"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><p>Tu número de celular solo se comparte con el productor si él acepta la solicitud.</p></div>
+          <div class="flex wrap gap-3">
+            <button class="btn btn-primario btn-grande" type="submit">Enviar solicitud</button>
+            <a class="btn btn-texto" href="producto-zanahoria.html">Cancelar</a>
+          </div>
+        </form>
+        <aside class="tarjeta pegajoso animar" style="--retraso:.16s">
+          <h2>Resumen</h2>
+          <dl class="ficha">
+            <dt>Producto</dt><dd>Zanahoria</dd>
+            <dt>Cantidad</dt><dd id="cant-resumen">3 kilos</dd>
+            <dt>Precio</dt><dd>$2.800 / kilo</dd>
+            <dt>Total aproximado</dt><dd id="total-sol" class="precio" style="font-size:22px">$8.400</dd>
+          </dl>
+          <p class="texto-suave mb-0">AgriMarket no cobra por la solicitud. El pago y la entrega los acuerdas con el productor por WhatsApp.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <nav class="nav-inferior" aria-label="Navegación rápida">
+    <a href="catalogo-sesion.html" class="activo" aria-current="page"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10h14l-1.5 9h-11z"/><path d="M8 10l4-6 4 6"/><path d="M10 14v2M14 14v2"/></svg>Productos</a>
+    <a href="mis-solicitudes.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13l2.5-8h11L20 13"/><path d="M4 13v6h16v-6h-5l-1 2h-4l-1-2z"/></svg>Solicitudes<span class="contador">1</span></a>
+    <a href="index.html"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>Salir</a>
+  </nav>
+  <div class="avisos" id="avisos" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
