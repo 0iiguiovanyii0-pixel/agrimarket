@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>User Flow del MVP | AgriMarket</title>
+<style>
+  body { margin: 0; background: #F7F5EF; font-family: "Nunito Sans", "Segoe UI", Arial, sans-serif; color: #24312A; }
+  .lienzo { width: 1240px; margin: 0 auto; padding: 28px 24px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  .sub { color: #5D6B62; margin: 0 0 20px; font-size: 14px; }
+  .carril { background: #fff; border: 1px solid #E3E0D6; border-radius: 14px; padding: 16px 18px 18px; margin-bottom: 16px; }
+  .carril h2 { font-size: 15px; margin: 0 0 12px; display: flex; gap: 8px; align-items: center; }
+  .rol { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 99px; }
+  .rol.c { background: #FBEBDD; color: #8A4B14; }
+  .rol.p { background: #E3F0E1; color: #2E6B3A; }
+  .fila { display: flex; align-items: stretch; gap: 0; }
+  .paso { flex: 1; border: 1.5px solid #C9D9C6; background: #FBFDFA; border-radius: 10px; padding: 9px 10px; font-size: 12.5px; line-height: 1.35; position: relative; }
+  .paso b { display: block; font-size: 13px; margin-bottom: 2px; }
+  .paso small { color: #6A766E; display: block; margin-top: 4px; font-family: Consolas, monospace; font-size: 11px; }
+  .paso.decision { background: #FFF8E6; border-color: #E7C977; }
+  .paso.nuevo { border-color: #2E6B3A; box-shadow: inset 0 0 0 1px #2E6B3A; }
+  .paso.fin { background: #2E6B3A; color: #fff; border-color: #2E6B3A; }
+  .paso.fin small { color: #D5E8D2; }
+  .flecha { width: 26px; display: flex; align-items: center; justify-content: center; color: #8BA592; font-size: 20px; flex: none; }
+  .rama { margin-top: 8px; font-size: 12px; color: #5D6B62; display: flex; gap: 18px; flex-wrap: wrap; }
+  .rama span::before { content: "↳ "; color: #B07A2A; font-weight: 700; }
+  .leyenda { display: flex; gap: 18px; font-size: 12px; color: #5D6B62; margin-top: 6px; }
+  .leyenda i { display: inline-block; width: 14px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; border: 1.5px solid #C9D9C6; background: #FBFDFA; }
+  .leyenda i.n { border-color: #2E6B3A; box-shadow: inset 0 0 0 1px #2E6B3A; }
+  .leyenda i.d { background: #FFF8E6; border-color: #E7C977; }
+  .leyenda i.f { background: #2E6B3A; border-color: #2E6B3A; }
+</style>
+</head>
+<body>
+<div class="lienzo" id="userflow">
+  <h1>User Flow del MVP (versión 3)</h1>
+  <p class="sub">Recorridos que el MVP ya ejecuta con datos guardados. Entre paréntesis, la página o el archivo que lo resuelve.</p>
+
+  <div class="carril">
+    <h2><span class="rol c">Comprador</span> Encontrar un producto y pedirlo</h2>
+    <div class="fila">
+      <div class="paso"><b>Inicio o catálogo</b>Filtra por categoría, municipio o nombre<small>catalogo.html</small></div>
+      <div class="flecha">→</div>
+      <div class="paso"><b>Detalle del producto</b>Precio, cantidad, origen, entregas y productor<small>producto.html?id=</small></div>
+      <div class="flecha">→</div>
+      <div class="paso decision"><b>¿Tiene sesión?</b>Si no, ingresa y vuelve al mismo producto<small>login.html?p=</small></div>
+      <div class="flecha">→</div>
+      <div class="paso nuevo"><b>Solicitud</b>Cantidad (máx. lo disponible), entrega y mensaje<small>solicitud.html?id=</small></div>
+      <div class="flecha">→</div>
+      <div class="paso"><b>Confirmación</b>Estado «Pendiente» y qué sigue<small>solicitud-enviada.html</small></div>
+      <div class="flecha">→</div>
+      <div class="paso fin"><b>Mis solicitudes</b>Pendiente, aceptada (WhatsApp), rechazada (motivo) o cancelada<small>mis-solicitudes.html</small></div>
+    </div>
+    <div class="rama"><span>Sin resultados en el catálogo: botón «Quitar filtros»</span><span>Producto agotado: no se puede pedir</span><span>Pendiente: el comprador puede cancelarla con confirmación</span></div>
+  </div>
+
+  <div class="carril">
+    <h2><span class="rol p">Productor</span> Publicar y atender solicitudes</h2>
+    <div class="fila">
+      <div class="paso"><b>Ingreso</b>Cuenta de productora aprobada<small>login.html</small></div>
+      <div class="flecha">→</div>
+      <div class="paso nuevo"><b>Panel</b>Cifras reales: nuevas, activos, aceptadas y agotados<small>panel-productor.html</small></div>
+      <div class="flecha">→</div>
+      <div class="paso nuevo"><b>Publicar producto</b>3 pasos con vista previa y validación; foto reducida a 480 px<small>publicar-producto.html</small></div>
+      <div class="flecha">→</div>
+      <div class="paso"><b>Mis productos</b>Cambia cantidad, activa o desactiva<small>mis-productos.html</small></div>
+      <div class="flecha">→</div>
+      <div class="paso decision"><b>Solicitud nueva</b>¿Puede entregar esa cantidad?<small>solicitudes-recibidas.html</small></div>
+      <div class="flecha">→</div>
+      <div class="paso fin"><b>Aceptar</b>Se descuenta la cantidad y se abre WhatsApp con el mensaje listo<small>AgriDatos.responder()</small></div>
+    </div>
+    <div class="rama"><span>Rechazar: mensaje opcional con motivos rápidos</span><span>Cantidad insuficiente: el sistema no deja aceptar</span><span>Cantidad en 0: el producto sale del catálogo</span></div>
+  </div>
+
+  <div class="leyenda"><span><i></i>Pantalla que ya existía en el prototipo</span><span><i class="n"></i>Pantalla que cambió en el MVP</span><span><i class="d"></i>Decisión o regla</span><span><i class="f"></i>Fin del recorrido</span></div>
+</div>
+
+<div class="lienzo" id="journey" style="padding-top:8px">
+  <h1>Customer Journey Map de la compradora con el MVP</h1>
+  <p class="sub">Persona: consumidora urbana de Bogotá que hoy compra en la plaza o el supermercado (User Persona 2 de la Actividad 1).</p>
+  <style>
+    table.cjm { width: 100%; border-collapse: separate; border-spacing: 6px; font-size: 12.5px; }
+    .cjm th { background: #2E6B3A; color: #fff; padding: 8px; border-radius: 8px; font-size: 13px; }
+    .cjm td { background: #fff; border: 1px solid #E3E0D6; border-radius: 8px; padding: 8px 9px; vertical-align: top; line-height: 1.35; }
+    .cjm td.eje { background: #EEF3EC; font-weight: 700; width: 120px; }
+    .emo { font-size: 13px; font-weight: 700; }
+    .emo.alta { color: #2E6B3A; } .emo.media { color: #B07A2A; } .emo.baja { color: #A33A2B; }
+    .cambio { background: #FFF8E6 !important; border-color: #E7C977 !important; }
+  </style>
+  <table class="cjm">
+    <tr><th></th><th>1. Descubre</th><th>2. Explora</th><th>3. Decide</th><th>4. Solicita</th><th>5. Espera respuesta</th><th>6. Acuerda y recibe</th></tr>
+    <tr><td class="eje">Qué hace</td><td>Llega por recomendación o redes y abre la portada</td><td>Filtra por categoría y municipio, compara precios</td><td>Lee el detalle, el origen y quién cultiva</td><td>Elige cantidad, forma de entrega y escribe un mensaje</td><td>Revisa «Mis solicitudes»</td><td>Escribe por WhatsApp, paga y recoge</td></tr>
+    <tr><td class="eje">Punto de contacto</td><td>index.html</td><td>catalogo.html</td><td>producto.html</td><td>solicitud.html</td><td>mis-solicitudes.html</td><td>WhatsApp (fuera del sistema)</td></tr>
+    <tr><td class="eje">Qué siente</td><td><span class="emo media">Curiosa</span>, ¿será confiable?</td><td><span class="emo alta">Contenta</span>, encuentra rápido lo que busca</td><td><span class="emo alta">Confiada</span> al ver «productor verificado» y la finca</td><td><span class="emo media">Atenta</span> al total aproximado</td><td><span class="emo media">Ansiosa</span> si tarda la respuesta</td><td><span class="emo alta">Satisfecha</span>, compra fresco y directo</td></tr>
+    <tr><td class="eje">Dolor</td><td>No conoce la marca</td><td>Antes: tarjetas fijas que no cambiaban</td><td>Duda si hay existencias reales</td><td>Teme pedir más de lo que hay</td><td>No sabe si el productor vio el pedido</td><td>Coordinar pago y entrega</td></tr>
+    <tr><td class="eje">Cambio en el MVP</td><td class="cambio">El encabezado reconoce la sesión y lleva a «Mis solicitudes»</td><td class="cambio">El catálogo muestra solo productos activos y con existencias, con conteo real</td><td class="cambio">Cantidad disponible real y estado «Agotado» si llega a 0</td><td class="cambio">El selector no deja pasar de lo disponible y calcula el total</td><td class="cambio">Estados reales: pendiente, aceptada, rechazada con motivo o cancelada</td><td class="cambio">Botón que abre WhatsApp con el mensaje ya escrito</td></tr>
+  </table>
+</div>
+</body>
+</html>

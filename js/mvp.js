@@ -52,6 +52,19 @@
     }
   });
 
+  // En las páginas públicas, si ya hay sesión, el encabezado lleva a la cuenta en vez de pedir ingreso
+  if (usuario) {
+    var inicio = usuario.rol === 'productor' ? 'panel-productor.html' : (usuario.rol === 'admin' ? 'admin.html' : 'mis-solicitudes.html');
+    document.querySelectorAll('header a[href="login.html"]').forEach(function (a) {
+      a.textContent = usuario.rol === 'comprador' ? 'Mis solicitudes' : 'Mi panel';
+      a.href = inicio;
+    });
+    document.querySelectorAll('header a[href="registro.html"]').forEach(function (a) {
+      a.textContent = 'Hola, ' + usuario.nombre.split(' ')[0];
+      a.href = inicio;
+    });
+  }
+
   // Enlace para dejar los datos como al principio (útil para pruebas y para la docente)
   var pie = document.querySelector('.pie .contenedor');
   if (pie) {
