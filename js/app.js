@@ -1,6 +1,6 @@
-// AgriMarket - interacciones del prototipo (versión 2)
-// En esta fase no hay servidor ni base de datos: el código simula la navegación
-// y las respuestas de la interfaz para poder evaluarla con usuarios.
+// AgriMarket - interacciones de la interfaz (MVP, versión 3)
+// Los datos se leen y se guardan con AgriDatos (js/datos.js); las pantallas que
+// dependen de datos se arman en js/mvp.js antes de que corra este archivo.
 
 var parametros = new URLSearchParams(window.location.search);
 var raiz = document.documentElement;
@@ -212,9 +212,10 @@ var nombresProducto = {
 var formIngreso = document.getElementById('form-ingreso');
 if (formIngreso) {
   var productoPendiente = parametros.get('p');
-  if (productoPendiente && nombresProducto[productoPendiente]) {
+  var productoElegido = productoPendiente ? AgriDatos.producto(productoPendiente) : null;
+  if (productoElegido) {
     document.getElementById('aviso-producto').hidden = false;
-    document.getElementById('nombre-producto').textContent = nombresProducto[productoPendiente];
+    document.getElementById('nombre-producto').textContent = productoElegido.nombre;
   }
   formIngreso.addEventListener('submit', function (evento) {
     evento.preventDefault();
@@ -224,13 +225,17 @@ if (formIngreso) {
       document.getElementById('error-ingreso').hidden = false;
       return;
     }
+    // Cuentas de demostración: admin, productora (Rosa) y compradora (Laura)
     var destino = 'catalogo-sesion.html';
     if (correo.indexOf('admin') !== -1) {
+      AgriDatos.ingresar('admin');
       destino = 'admin.html';
     } else if (correo.indexOf('rosa') !== -1 || correo.indexOf('productor') !== -1) {
+      AgriDatos.ingresar('rosa');
       destino = 'panel-productor.html';
-    } else if (productoPendiente && nombresProducto[productoPendiente]) {
-      destino = 'solicitud-' + productoPendiente + '.html';
+    } else {
+      AgriDatos.ingresar('laura');
+      if (productoElegido) { destino = 'solicitud.html?id=' + encodeURIComponent(productoElegido.id); }
     }
     botonCargando(formIngreso.querySelector('button[type="submit"]'), 'Ingresando');
     setTimeout(function () { window.location.href = destino; }, 600);
@@ -329,7 +334,7 @@ document.addEventListener('click', function (e) {
   if (!boton) { return; }
   document.getElementById('texto-whatsapp').textContent = boton.getAttribute('data-whatsapp');
   abrirModal('modal-whatsapp', function () {
-    mostrarAviso('En la versión final aquí se abre WhatsApp con el mensaje listo.');
+    window.open('https://wa.me/?text=' + encodeURIComponent(boton.getAttribute('data-whatsapp')), '_blank', 'noopener');
   });
 });
 
@@ -576,6 +581,22 @@ if (formPublicar) {
     lector.readAsDataURL(archivo);
   });
 
+  // La foto se reduce a 480 px antes de guardarla para que no ocupe mucho espacio
+  function reducirFoto(dataUrl, listo) {
+    if (!dataUrl) { listo(null); return; }
+    var img = new Image();
+    img.onload = function () {
+      var escala = Math.min(1, 480 / Math.max(img.width, img.height));
+      var lienzo = document.createElement('canvas');
+      lienzo.width = Math.round(img.width * escala);
+      lienzo.height = Math.round(img.height * escala);
+      lienzo.getContext('2d').drawImage(img, 0, 0, lienzo.width, lienzo.height);
+      listo(lienzo.toDataURL('image/jpeg', 0.75));
+    };
+    img.onerror = function () { listo(null); };
+    img.src = dataUrl;
+  }
+
   formPublicar.addEventListener('submit', function (evento) {
     evento.preventDefault();
     var errorNombre = campoNombre.value.trim() === '';
@@ -590,9 +611,20 @@ if (formPublicar) {
       return;
     }
     botonCargando(formPublicar.querySelector('button[type="submit"]'), 'Publicando');
-    setTimeout(function () {
-      window.location.href = 'mis-productos.html?publicado=' + encodeURIComponent(campoNombre.value.trim());
-    }, 800);
+    var sesion = AgriDatos.sesion();
+    var categoriaElegida = campoCategoria.value || 'Frutas';
+    reducirFoto(fotoSubida, function (foto) {
+      AgriDatos.crearProducto({
+        productor: sesion && sesion.rol === 'productor' ? sesion.id : 'rosa',
+        nombre: campoNombre.value.trim(), cat: categoriaElegida, desc: campoDesc.value.trim(),
+        precio: soloNumero(campoPrecio.value), unidad: campoUnidad.value.toLowerCase(),
+        cantidad: soloNumero(campoCantidad.value),
+        foto: foto || 'img/' + (ilustraciones[categoriaElegida] || ['brote'])[0] + '.svg'
+      });
+      setTimeout(function () {
+        window.location.href = 'mis-productos.html?publicado=' + encodeURIComponent(campoNombre.value.trim());
+      }, 500);
+    });
   });
   vistaPrevia();
 }
